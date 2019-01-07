@@ -108,3 +108,5 @@
 
 - 2018-12-31: debugging/improvements (reconstructed notes)
 
+- 2019-01-07: debugging/improvements (reconstructed notes)
+
